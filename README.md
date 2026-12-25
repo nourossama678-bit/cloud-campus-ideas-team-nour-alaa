@@ -11,6 +11,20 @@ Students often receive course materials through scattered WhatsApp groups, email
 - Access is limited to the students enrolled in each course
 
 ## Target Users
+ feature-users-benefits
+Students who need quick access to lectures, assignments and announcements.
+
+Instructors and teaching assistants who upload and update course materials.
+
+Department staff who organise course resources.
+
+## Benefits
+Saves time: everything for a course is in one organised place.
+
+Everyone always uses the latest version of each file.
+
+Materials are available from any device, which reduces lost or missing files.
+
 - Students who need quick access to lectures, assignments and announcements
 - Instructors and teaching assistants who upload and update course materials
 - Department staff who organise course resources
@@ -19,3 +33,4 @@ Students often receive course materials through scattered WhatsApp groups, email
 1. Saves time: everything for a course is in one organised place.
 2. Everyone always uses the latest version of each file.
 3. Materials are available from any device, which reduces lost or missing files.
+ main
